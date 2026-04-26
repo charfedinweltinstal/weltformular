@@ -1,0 +1,21 @@
+{
+  "name": "WeltFormular",
+  "short_name": "WeltForm",
+  "description": "Aplicație pentru configurare instalații termice",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#1f5e7e",
+  "background_color": "#eef2f5",
+  "icons": [
+    {
+      "src": "https://via.placeholder.com/192x192/1f5e7e/white?text=WF",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://via.placeholder.com/512x512/1f5e7e/white?text=WF",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
